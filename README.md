@@ -1,6 +1,6 @@
 # 火箭小僵尸 · Zombie Fly
 
-A cute first-person rocket game for kids. A little green zombie rides a rocket through a pastel sky, crashes into smiling cartoon planes (they pop into stars and candy) and collects hair clips that end up on its head. One round lasts 60 seconds.
+A cute first-person rocket game for kids. Seen from just behind, a little green zombie rides a rocket through a pastel sky, crashes into smiling cartoon planes (they pop into stars and candy) and collects hair clips that end up on its head. One round lasts 60 seconds.
 
 ## Controls
 - **Camera (AR):** the phone's front camera tracks your face. Move or tilt your head left and the rocket goes left; right and it goes right. A 3-second countdown calibrates "straight ahead" at the start.
